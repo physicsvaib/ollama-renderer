@@ -15,7 +15,7 @@ app.add_middleware(
 )
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL_NAME = "qwen3.5"
+MODEL_NAME = "llama3.2"
 
 async def stream_ollama(prompt: str):
     payload = {"model": MODEL_NAME, "prompt": prompt, "stream": True}
