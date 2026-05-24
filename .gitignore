@@ -1,0 +1,56 @@
+# ---- React / Node (inside ollama-renderer/) ----
+ollama-renderer/node_modules/
+ollama-renderer/build/
+ollama-renderer/dist/
+ollama-renderer/npm-debug.log*
+ollama-renderer/yarn-debug.log*
+ollama-renderer/yarn-error.log*
+ollama-renderer/.pnpm-debug.log*
+ollama-renderer/.env.local
+ollama-renderer/.env.development.local
+ollama-renderer/.env.test.local
+ollama-renderer/.env.production.local
+
+# ---- Python / FastAPI (root) ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.log
+*.pot
+*.pyc
+*.sqlite3
+*.db
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage / Testing
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+coverage.xml
+*.cover
+*.py,cover
+
+# Misc
+.DS_Store
+Thumbs.db
